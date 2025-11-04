@@ -71,7 +71,7 @@
 //Console.WriteLine("o valor multiplicado é:" + n);
 
 //Console.WriteLine("informe o primeiro número:");
-//int n1  = int.Parse((Console.ReadLine()));
+//int n1 = int.Parse((Console.ReadLine()));
 
 //Console.WriteLine("Informe o segundo número:");
 //int n2 = int.Parse(((Console.ReadLine())));
@@ -85,24 +85,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 //using System.Net.NetworkInformation;
 //using System.Runtime.Serialization;
 
@@ -112,12 +94,12 @@
 //n1 = int.Parse(Console.ReadLine());
 //Console.WriteLine(" Informe um numero inteiro:");
 //n2 = int.Parse(Console.ReadLine());
-//Console.WriteLine("Os numeros informados são: " + n1 + " e " + n2 + + ".";
+//Console.WriteLine("Os numeros informados são: " + n1 + " e " + n2 + +".";
 
 
 //string n1, n2;
 
-//Console.ReadLine("Informe um numero inteiro" );
+//Console.ReadLine("Informe um numero inteiro");
 //n1 = Console.ReadLine();
 //Console.WriteLine("Informe outro numero inteiro:";
 //n2 = Console.ReadLine();
