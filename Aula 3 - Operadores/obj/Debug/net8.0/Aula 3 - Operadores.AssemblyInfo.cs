@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Aula 3 - Operadores")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+393c6ac902865d019c6200fa076e0aacd89db316")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c99bccd3bd10975532215e7bf009ba4769f74c46")]
 [assembly: System.Reflection.AssemblyProductAttribute("Aula 3 - Operadores")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Aula 3 - Operadores")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

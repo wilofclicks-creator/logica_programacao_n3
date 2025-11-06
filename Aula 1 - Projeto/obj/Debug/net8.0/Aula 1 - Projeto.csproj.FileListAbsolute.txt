@@ -12,3 +12,4 @@ C:\Users\wilson.ssantos8\source\repos\Aula 1 - Projeto\obj\Debug\net8.0\refint\A
 C:\Users\wilson.ssantos8\source\repos\Aula 1 - Projeto\obj\Debug\net8.0\Aula 1 - Projeto.pdb
 C:\Users\wilson.ssantos8\source\repos\Aula 1 - Projeto\obj\Debug\net8.0\Aula 1 - Projeto.genruntimeconfig.cache
 C:\Users\wilson.ssantos8\source\repos\Aula 1 - Projeto\obj\Debug\net8.0\ref\Aula 1 - Projeto.dll
+C:\Users\wilson.ssantos8\source\repos\Aula 1 - Projeto\obj\Debug\net8.0\Aula 1 - Projeto.sourcelink.json

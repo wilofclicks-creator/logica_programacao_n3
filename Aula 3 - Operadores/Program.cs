@@ -83,8 +83,6 @@
 //Console.WriteLine("Divisão: " + ((double)n1 / n2));
 
 
-
-
 //using System.Net.NetworkInformation;
 //using System.Runtime.Serialization;
 
